@@ -1,0 +1,20 @@
+Nombre del Proyecto: Calculadora de peso (Roblox Studio) 
+by Yurem Gvr
+
+Este es mi primer proyecto que subire a GitHub, esto esta dentro de Roblox Studio
+en el cual consiste en un script de Lua dentro de un "Place" de Roblox Studio
+que calcula el peso de un objeto o persona en diferentes planetas (Mercurio, Marte y Jupiter)
+al ingresar tu peso en la tierra q se divide por la gravedad de estos tres planetas.
+
+Funcionamiento: el jugador puede ingresar cualquier numero o bueno (Peso) 
+este mismo peso esta con la gravedad de la tierra, y al ingresar un numero y seleccionar una imagen de
+los planetas, luego en el script realiza el calculo dividiendo ese calculo por la gravedad de los planetas
+de: Mercurio, Marte y Jupiterr.
+
+Archivos dentro de esta carpeta:
+- "Tu peso en planetas" que es el archivo completo del "Place" de Roblox
+- "CalculadoraScript" El script principal que contiene la logica sobre la divicion y las constantes de las gravedades
+- y un video de como funciona el script ya corriendolo en Roblox studio
+aqui el link para poder verlo:
+(https://drive.google.com/drive/folders/1fWAikvkxgb35mGgzGvUTxdrILtLp4GJJ?usp=drive_link)
+
